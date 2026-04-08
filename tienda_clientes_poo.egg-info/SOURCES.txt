@@ -1,0 +1,12 @@
+README.md
+main.py
+setup.py
+clientes/__init__.py
+clientes/cliente.py
+clientes/cliente_premium.py
+clientes/gestor.py
+tienda_clientes_poo.egg-info/PKG-INFO
+tienda_clientes_poo.egg-info/SOURCES.txt
+tienda_clientes_poo.egg-info/dependency_links.txt
+tienda_clientes_poo.egg-info/entry_points.txt
+tienda_clientes_poo.egg-info/top_level.txt

@@ -1,0 +1,57 @@
+[
+  {
+    "tipo": "premium",
+    "nombre": "Franco",
+    "email": "franco@da.com",
+    "contraseña": "hola",
+    "historial": [],
+    "descuento": 0.2,
+    "puntos": 0
+  },
+  {
+    "tipo": "cliente",
+    "nombre": "pepe",
+    "email": "pepe@pepe",
+    "contraseña": "pepe",
+    "historial": [
+      "papa"
+    ]
+  },
+  {
+    "tipo": "cliente",
+    "nombre": "Ana",
+    "email": "ana@example.com",
+    "contraseña": "ana123",
+    "historial": []
+  },
+  {
+    "tipo": "premium",
+    "nombre": "Carlos",
+    "email": "carlos@example.com",
+    "contraseña": "carlos123",
+    "historial": [],
+    "descuento": 0.15,
+    "puntos": 0
+  },
+  {
+    "tipo": "cliente",
+    "nombre": "Maria",
+    "email": "maria@example.com",
+    "contraseña": "maria123",
+    "historial": [
+      "libro"
+    ]
+  },
+  {
+    "tipo": "premium",
+    "nombre": "Juan",
+    "email": "juan@example.com",
+    "contraseña": "juan123",
+    "historial": [
+      "cafe",
+      "pan"
+    ],
+    "descuento": 0.1,
+    "puntos": 5
+  }
+]

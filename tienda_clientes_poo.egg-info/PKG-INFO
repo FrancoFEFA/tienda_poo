@@ -1,0 +1,64 @@
+Metadata-Version: 2.4
+Name: tienda-clientes-poo
+Version: 1.0.0
+Summary: Sistema de gestión de clientes para una tienda virtual usando POO.
+Author: Trabajo Práctico - POO
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-python
+Dynamic: summary
+
+Como usar:
+
+### Paso previo importante
+
+Antes que nada, asegúrate de compilar/preparar el proyecto ejecutando:
+
+```bash
+pyproject-build.exe
+```
+
+# Ejecutar directamente
+
+Para ejecutar el programa directamente desde el código fuente:
+
+```bash
+python main.py
+```
+
+### Instalar como paquete
+
+Para instalar el paquete en tu entorno Python:
+
+```bash
+pip install .
+```
+
+Luego, puedes ejecutar el programa con:
+
+```bash
+tienda
+```
+## Si aun no tienes el entorno creado (py)
+
+```bash
+python -m venv venv
+```
+
+# Generar paquete redistribuible
+
+Para crear un paquete redistribuible (wheel y tar.gz):
+
+```bash
+python -m pip install build
+python -m build
+```
+
+Esto genera los archivos en el directorio `dist/`, como `tienda_poo-1.0.0.tar.gz`.
